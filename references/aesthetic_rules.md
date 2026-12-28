@@ -1,57 +1,40 @@
-# Academic Diagram Aesthetic Rules, Calibrated Judgment & Anti-Plastic Playbook
+# Aesthetic Rules — Open-Canvas Art Direction
 
-Distilled from 48 visually audited figures across *Nature Communications*, *Nature Machine Intelligence*, *Nature Human Behaviour*, *npj Digital Medicine*, *IEEE TKDE/TNNLS/TASE/TON*, *ACM TIST*, *Information Fusion*, *KBS*, *ESWA*, and *Financial Innovation*.
+Distilled from 48 audited Q1/Q2 figures (Nature Comm., NMI, IEEE TKDE/TNNLS, Information Fusion, KBS, ESWA…) and from live rejection feedback on box-style drafts.
 
----
+## 1. Core Laws
 
-## 0. Principle 0 — Independent Editorial Judgment (Anti-Sycophancy Rule)
+1. **Design first.** Draft quality is 80% of the result; reviewers cannot fix a bad skeleton. Write the design brief (SKILL.md Step 1) before drawing.
+2. **Zero-box open canvas.** Pure `#FFFFFF`, ≥ 45% white space. Group with borderless pale Morandi "mist" zones, never outlined containers.
+3. **Word budget.** Fig. 1 ≈ 30-50 words (real refs: FW-01 ≈ 35, MD-02 ≈ 28). No tables, metrics, hyper-parameters, multi-line equations or bottom legend box. Only short symbols (τ₀, k₀, Ω_k, φ(f)).
+4. **Single hero.** Exactly one core-method object is sculptural (soft 3D isometric, translucent, deepest color, ~2× weight). Everything else stays light and flat.
+5. **Graceful flow.** Curved arrows of varied weight: thick navy primary flow, thin dashed auxiliary / loss paths. No 90° circuit-style elbows.
+6. **1-to-1 color bijection.** Same module = same color everywhere (and across figures). Example: slate-blue = context, terracotta = account role, sage-teal = graph / lookup, navy = main model + online flow, muted rose = offline loss / cutoff. Concatenated vector bands match their incoming arrow colors.
+7. **Visual-to-math isomorphism.** n-node graph ↔ n×n matrix with empty diagonal; cumulative curves monotone and flat until the threshold dot; loss arrow points INTO the model; the originator dot comes first on every timeline.
+8. **Typography.** One clean sans-serif (Arial / Helvetica / Liberation Sans), 2-3 size tiers, legible at column width.
 
-Treat user style preferences as **high-priority priors, NOT blind dogma**:
-- **Palette Calibration**: `morandi_soft` is the default for conceptual frameworks, models, and 2–4 series charts because its calm low-saturation aesthetic naturally prevents AI glare. **HOWEVER**, if a specific figure has 5–7 overlapping experimental curves or dense multi-tier IEEE blocks where washed-out Morandi tones lose visual distinguishability, switch rationally to `nature_clean`, `ieee_crisp`, or `okabe_soft` and explain why!
-- **Cohesive Canvas vs. Justified Sub-Panels (`a/b`)**: Prefer ONE seamless unified flow canvas for method frameworks; **forbid** gratuitous fragmented `(a)(b)(c)(d)` infographic cards and decorative `1. 2. 3.` / `①②③` circles that scream "AI template." **HOWEVER**, when a genuinely complex model requires an Overview + 1–2 focused Module Zoom-in callouts (cf. `FW-03`, `FW-10`), or an experimental figure pairs two complementary views (e.g., Global Importance + SHAP Beeswarm, `EX-05`), clean minimal `(a)/(b)` indexing IS authentic Q1 practice—never ban a structurally superior layout dogmatically!
-- **Push Back Constructively**: If a user's ad-hoc request would harm clarity, overcrowd a single panel, or violate academic conventions (e.g., squeezing 40 boxes into one tiny single-column diagram), respectfully explain the trade-off and propose the publication-grade solution.
+## 2. Anti-List (any hit → rebuild, not patch)
 
----
-
-## 1. Four Aesthetic Iron Laws
-
-### Law 1 — Same Module = Same Color, Restrained Restraint
-- **Semantic Binding**: Bind every functional role to ONE hue family across the entire figure—and keep that exact mapping consistent across Fig. 1, Fig. 2, and experimental charts in the same paper.
-  - Default Morandi semantic roles: `Input / Raw Data` = Stone Gray (`#F4F6F8` fill / `#959CA6` border); `Proposed Core Module` = Dusty Denim Blue (`#EEF2F5` fill / `#4A6B82` border); `Fusion / Interaction` = Muted Sage (`#EEF5F1` fill / `#6E9887` border); `Feedback / Loss / Key Decision` = Dusty Terracotta (`#FBF1EE` fill / `#C97A63` border).
-- **Color Budget Rule**: Pure white background (`#FFFFFF`) MUST occupy >= 35% of the canvas. Chromatic fills should be **soft 10%–20% pastel tints**, reserving medium-dark saturated hues ONLY for compact header bars, primary flow arrows, or highlighted "Ours" curves.
-- **Anti-Hijack Test**: Squint at the figure. If bright boxes jump out louder than the main logical spine, desaturate fills by 40%.
-
-### Law 2 — Line-Weight & Nesting Hierarchy ("粗细结合、层次分明")
-- **3-Tier Stroke System**:
-  - **Tier 1 (Primary Spine)**: Bold crisp solid arrow (`1.8–2.4 pt`, `#1E293B` or primary hue) guiding the eye along the core pipeline.
-  - **Tier 2 (Sub-Module Internal Flow)**: Medium solid arrow (`1.1–1.4 pt`, `#475569`).
-  - **Tier 3 (Auxiliary / Residual / Feedback / Gradient)**: Thin dashed or dotted arrow (`0.8–1.1 pt`, `#64748B` or muted semantic accent). Add a tiny compact **Arrow Legend** whenever >2 arrow styles appear (cf. `MD-03`, `SY-05`).
-- **Container Nesting**:
-  - Outer macro stage container: Ultra-light tint (`#F7F9FC`) + thin dashed border (`1.0 pt`) OR frameless soft swimlane band (`FW-01`).
-  - Inner computation block: Crisp solid rounded rectangle (`radius 4–6 px`, `1.2 pt` border, white or pale tinted fill).
-  - Never nest more than 3 box levels deep—if a sub-module is complex, use **Overview + Focused Zoom-In Callout** (`FW-03`, `FW-10`, `MD-05`).
-
-### Law 3 — Zero "AI Plastic Feel" (Hard Negative List)
-
-| Strictly Forbidden (Plastic / Amateur AI Signs) | Mandatory Q1/Q2 Replacement |
+| Forbidden | Do instead |
 | :--- | :--- |
-| Gratuitous `(a)(b)(c)(d)` card-grid fragmentation or decorative `1. 2. 3.` / `①②③` circles on a linear flow | Seamless single-canvas unified flow guided by whitespace, container nesting, and clean arrows (`FW-05`, `FW-09`, `FW-11`, `FW-13`, `FW-16`) |
-| 3D beveled buttons, glossy highlights, glassmorphism | Pure 2D flat vector rectangles with uniform 1–1.5pt borders |
-| Heavy fuzzy drop shadows / glowing neon halos | Zero drop shadows (flat hairline strokes only) |
-| Rainbow/vibrant multi-stop gradients | Flat solid low-saturation pastel fills (10%–20% tint) on pure `#FFFFFF` canvas |
-| Cyberpunk circuits, glowing brains, futuristic robots | Minimal geometric abstractions (feature slabs, node-edge graphs, small matrix grids, crisp line icons) |
-| Cluttered decorative backgrounds / textured paper | Pure `#FFFFFF` background with >=35% disciplined whitespace |
-| Cartoonish commercial pitch-deck icons | Thin uniform monochrome/duotone vector glyphs |
-| Mixed random fonts, stretched glyphs, or cramped text | Uniform clean sans-serif (Arial / Helvetica / Liberation Sans), 2–3 crisp size tiers with generous box padding |
+| Dashboard cards with colored header strips; equal-height multi-column grids; boxes-in-boxes | Open canvas, mist zones, one hero |
+| `1 2 3 4` badges, ①②③, decorative `(a)(b)(c)` grids on a flow that is not strictly sequential | Let position and arrows carry the order. Use `(a)/(b)` only for a genuine overview + zoom-in or paired panels |
+| Clipart, humans, robots, glowing brains, pitch-deck icons | Abstract geometry: cube, prism, funnel, slab, curves, dots |
+| Cargo-cult cloning a reference's topology | Borrow feel only; topology from this paper's data flow |
+| Over-dense detail, everything equally loud | Cut words, promote the hero |
+| Neon glow, rainbow gradients, heavy drop shadows, over-bleached mud | Low-saturation tints, soft translucency |
+| 3+ reference images in one NB3 call | 1-2 matched refs |
 
-### Law 4 — Concise All-English Typography & Micro-Polish Standard
-- Default to clean, natural academic English regardless of manuscript language.
-- **Word Budget**: Macro stage header = 2–4 words; inner module box = 1–3 words (+ optional compact formula symbol like `X_t`, `z_fused`, `L_cls`); arrow label = 1–2 words.
-- **Micro-Polish Discipline (No Laziness)**: Crossing 85/100 is NOT finished. Always scrutinize font size legibility at real 2-column/1-column journal width, box vertical alignment, equal horizontal spacing, padding around text, arrow-to-border attachment points, and subtle hue balance.
+## 3. Track A (Nano Banana 3) Prompt Recipes
 
----
+- **First prompt**: pure white canvas; ~45-50% whitespace; borderless pale mist zones (name the hex colors); curved flow arrows thick/thin; ONE sculptural isometric translucent hero (name it); list the exact English labels allowed (≈ 30 words) and say "no other text". Refs: 1-2 anchors, say "use for feel only, do not copy layout".
+- **Surgical edit** (primary iteration tool): *"Keep 98% identical to the previous image. Make only these N fixes: …"* Examples: add k₀ marker on all three timelines; make the 4×4 matrix diagonal empty and shade row 1; make the loss arrow point up into the cube; place the breakout dot on the flat baseline.
+- **Garbled text**: *"Keep layout and palette identical; replace '[garbled]' with '[Exact Term]' in razor-sharp sans-serif; widen padding."*
+- **Color drift**: restate the module→hex map and change only the offending element.
+- **Style drift / copied reference elements**: strip inherited icons; keep only whitespace and weight feel.
+- Never paste numbered lists (digits leak onto the canvas). After 2-3 failed edits on one defect, regenerate from a cleaner prompt.
 
-## 2. Five Verified Q1/Q2 Color Systems (Smart Selection by Figure Type)
+## 4. Palettes (pick by figure type; default `morandi_soft` for open-canvas frameworks)
 
 | Palette ID | Best Venues & Scenarios | Core HEX Swatches (Primary / Secondary / Accent / Warm / Neutral / Light Fill) | AI Prompt Color Descriptor |
 | :--- | :--- | :--- | :--- |
@@ -61,23 +44,9 @@ Treat user style preferences as **high-priority priors, NOT blind dogma**:
 | **`ieee_crisp`** | *IEEE TKDE/TNNLS/TCSS/TII*, *ACM TIST* dense technical systems | `#26547C` / `#2A9D8F` / `#E06D53` / `#E9B44C` / `#6C757D` / `#EEF3F7` | `crisp IEEE Transactions flat vector palette of deep cobalt navy, clean muted cyan-teal, restrained coral, cool slate gray` |
 | **`okabe_soft`** | Dense 5–7 model experimental curves requiring maximum distinguishability | `#0072B2` / `#009E73` / `#D55E00` / `#E69F00` / `#CC79A7` / `#F3F6FA` | `colorblind-safe Okabe-Ito academic palette softened for publication clarity` |
 
----
 
-## 3. Seven Surgical Defect-Repair Prompt Recipes (For Track A Edits)
+Dense 5-7 curve charts: switch to `nature_clean`, `ieee_crisp` or `okabe_soft` for distinguishability.
 
-*(Note: If a figure's macro skeleton is broken, DO NOT PATCH—trigger **FULL REBUILD** or escalate to **Track C Precision SVG**!)*
+## 5. Track B Charts
 
-1. **Garbled / Misspelled English Labels**:
-   > *"Keep the layout and palette identical, fix ALL misspelled or blurry text to razor-sharp Arial/Helvetica sans-serif English: replace '[garbled]' with '[Exact Term]', widen box padding so no glyph touches borders."*
-2. **Lingering "AI Plastic Feel"**:
-   > *"Flatten the entire graphic into a strict 2D publication vector diagram: remove ALL drop shadows, 3D bevels, gloss, gradients, and glows; set canvas to pure flat #FFFFFF white; use uniform hairline strokes and flat low-saturation Morandi pastel fills only."*
-3. **Color Chaos / Violating Same-Module-Same-Color**:
-   > *"Unify color semantics strictly: color all [Module A] blocks muted denim-blue (#EEF2F5 fill, #4A6B82 border), all [Module B] blocks muted sage (#EEF5F1 fill, #6E9887 border), and neutral helper boxes stone gray (#F4F6F8 fill, #959CA6 border)."*
-4. **Messy / Crossing / Ambiguous Arrows**:
-   > *"Route all arrows strictly orthogonally with zero unnecessary crossings. Make primary spine arrows visibly thicker solid dark-slate and convert feedback/loss paths to thin dashed arrows; add a compact 2-item arrow legend."*
-5. **Crowded / Poor Column Aspect Ratio**:
-   > *"Increase pure-white breathing space to >= 35%, align parallel stages on a strict grid with uniform box heights, and enlarge labels so they remain crisp when scaled to double-column print width."*
-6. **Style Drift / Copied Irrelevant Reference Elements**:
-   > *"Strip all leftover icons or domain artifacts inherited from the reference sample; retain ONLY its clean flat-vector editorial quality and proportion while rendering exclusively our paper's modules and labels."*
-7. **Fragmented AI `(a)(b)(c)` / `1. 2. 3.` Clutter**:
-   > *"Remove gratuitous circular numbered step badges (1, 2, 3) and artificial (a)/(b)(c) card divisions; unify into ONE cohesive, continuous academic architecture flow connected by clean orthogonal arrows and subtle dashed containers."*
+Same-module-same-color, top frameless legend, Unicode minus, Liberation Sans, `mathtext.fontset="stixsans"`, 600 DPI single PNG, ≥ 35% breathing space, never invented data.

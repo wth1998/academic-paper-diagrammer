@@ -15,7 +15,6 @@ from PIL import Image
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 CATALOG_PATH = SKILL_ROOT / "references" / "sample_catalog.json"
-LOCAL_KIT_SAMPLES = Path("/home/antigravity/academic_diagram_kit")
 
 
 def save_white_bg(src: Path, dst: Path, max_w: int = 2000):
@@ -53,14 +52,6 @@ def fetch_codes(codes: list[str], out_dir: Path):
             paths.append(str(dst))
             continue
 
-        # 2. Check workspace kit cache
-        local_candidate = LOCAL_KIT_SAMPLES / it["rel_path"]
-        if local_candidate.exists():
-            shutil.copy2(local_candidate, dst)
-            print(f"[LOCAL] {c} -> {dst} | style: {it['style_keywords']}")
-            paths.append(str(dst))
-            continue
-
         # 2. Download from permanent OA source URL
         url = it.get("source_img_url", "")
         if not url:
@@ -68,8 +59,12 @@ def fetch_codes(codes: list[str], out_dir: Path):
             continue
         tmp = out_dir / f"{c}_raw.tmp"
         req = urllib.request.Request(url, headers={"User-Agent": "AcademicDiagramSkill/1.0"})
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            tmp.write_bytes(resp.read())
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                tmp.write_bytes(resp.read())
+        except Exception as e:
+            print(f"[WARN] Download failed for {c}: {e}")
+            continue
         save_white_bg(tmp, dst)
         tmp.unlink(missing_ok=True)
         print(f"[FETCHED] {c} -> {dst} | style: {it['style_keywords']}")

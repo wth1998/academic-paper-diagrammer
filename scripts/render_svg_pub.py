@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Track C Deterministic Vector Renderer: Convert a clean publication SVG (or HTML+SVG)
-into an ultra-crisp 3x/4x Retina (300-400 DPI) PNG + lossless vector PDF using Playwright/Chrome.
+into an ultra-crisp 600 DPI lossless PNG (PDF optional) using Playwright/Chrome.
 
 Guarantees:
 - 100% exact English spelling, math subscripts/superscripts, and pixel-accurate alignment

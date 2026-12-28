@@ -1,9 +1,27 @@
-# Adversarial Multi-Agent Blind Review & Debate Protocol
+# Independent Review & Debate Protocol (advisory, run AFTER the draft passes the producer's squint test)
 
 This reference defines the exact subagent definitions, blind-review prompts, scoring rubrics, regression checks, and cross-critic debate mediation scripts for `academic-paper-diagrammer`.
 
 **Core Principle — Separation of Powers**:
 The Main Agent (Lead Producer) is **STRICTLY FORBIDDEN** from self-certifying or self-approving its own figures. Confirmation bias ("I edited it, so it must be fixed now") is the #1 failure mode of automated diagramming. Only the **Independent Blind-Review Panel** may issue `CONSENSUS_PASS`.
+
+---
+
+## 0. Redlines & Calibration (apply to BOTH critics)
+
+Critic scores are advisory; the human's visual verdict and the side-by-side with the Q1 boards outrank them. Fidelity alone must never rescue a poorly designed figure.
+
+Mandatory side-by-side: open the candidate next to the anchor refs (e.g. `FW-01`, `FW-02`, `FW-11`, `FW-12`, `MD-02` in `resources/samples/`) and state the gap.
+
+Automatic `REBUILD` (score ≤ 70) when any is true:
+- Box-and-line dashboard syndrome (cards with header strips, equal grids, boxes-in-boxes, 90° elbow arrows).
+- Fig. 1 word budget exceeded (> ~50 words) or tables/metrics/multi-line equations inside Fig. 1.
+- No single hero module (everything equal weight).
+- Clipart/icons, numbered `1 2 3 4` badges, decorative panel grids.
+- Cargo-cult clone of a reference's topology.
+- Colors not 1-to-1 with modules; visual-to-math mismatch (e.g. n nodes vs wrong matrix size).
+
+Producer may rebut a critic only with a concrete, checkable argument; silent override is forbidden. Never let a "98/100 fidelity" paper over a design failure.
 
 ---
 
@@ -89,7 +107,7 @@ Output Format (Strict Markdown):
 
 | Fidelity Verdict | Aesthetics Verdict | Mandatory Main Agent Action |
 | :---: | :---: | :--- |
-| **`REBUILD`** (either) | **`REBUILD`** (either) | **STOP PATCHING.** Trash the broken skeleton. Analyze why the macro layout failed, rethink the blueprint / switch Q1 reference anchor / consider escalating from Track A (`generate_image`) to **Track C (Precision SVG → 300 DPI PNG)**, and build a fresh `v(N+1)` from scratch. |
+| **`REBUILD`** (either) | **`REBUILD`** (either) | **STOP PATCHING.** Trash the broken skeleton. Analyze why the macro layout failed, rethink the blueprint / switch Q1 reference anchor / consider escalating from Track A (`generate_image`) to **Track C (HTML/SVG → 600 DPI PNG) as a hybrid text layer, or rebuild Track A from a cleaner brief**, and build a fresh `v(N+1)` from scratch. |
 | **`PATCH`** | **`PATCH`** or **`PASS`** | Check for **Critic Conflict** (see Debate step below). Otherwise execute EVERY listed Critical, Major, AND high-impact Micro-Polish fix cleanly -> generate `v(N+1)` -> re-submit to BOTH critics for side-by-side regression verification. |
 | **`PASS`** (>=96) | **`PASS`** (>=95) | **Verify Zero Open Micro-Polishes**: Confirm BOTH critics explicitly found `0 Critical`, `0 Major`, and `0 high-impact micro-polishes`. If both agree -> **CONSENSUS_REACHED — Freeze & Deliver!** |
 
@@ -109,7 +127,7 @@ Whenever `paper-fidelity-reviewer` and `journal-aesthetics-critic` give **confli
 1. **No Endless Patching on Track A (`generate_image`)**:
    - Raster image editing accumulates blur and randomly mutates previously fixed text.
    - Rule: On Track A, allow at most **1–2 localized patches** on a strong layout, OR **1 full rebuild** from a cleaner blueprint.
-   - If Track A still fails spelling, math notation, or pixel-level alignment/font micro-polish after 2 attempts -> **ESCALATE TO TRACK C (`scripts/render_svg_pub.py`)**! Programmatic SVG rendered via headless Chromium at 3x Retina delivers **100% deterministic typography, exact font-size control, exact HEX color consistency, zero regressions, and crisp 300+ DPI PNG + vector PDF**!
+   - If Track A still fails spelling, math notation, or pixel-level alignment/font micro-polish after 2 attempts -> **ESCALATE TO TRACK C (`scripts/render_svg_pub.py`)**! Programmatic SVG rendered via headless Chromium at 3x Retina delivers **100% deterministic typography, exact font-size control, exact HEX color consistency, zero regressions, and crisp 600 DPI lossless PNG (PDF only if requested)**!
 2. **Honesty Over Fake Perfection**:
    - Typical target: reach `CONSENSUS_PASS` (both >= 95/100) within **2–4 rounds** (hard ceiling: 5 rounds so execution stays practical).
    - If a subtle trade-off still remains after 5 rounds, NEVER disguise it behind a confident "frozen final summary." Present the exact critic scores, what was refined, and the exact trade-off transparently to the user.

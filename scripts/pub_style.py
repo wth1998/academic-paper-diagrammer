@@ -5,7 +5,7 @@ Enforces:
 - Pure white background, clean sans-serif English typography (Arial / DejaVu Sans)
 - Restrained, low-saturation academic palettes (semantic module consistency, zero neon/plastic feel)
 - Clear line-weight hierarchy (thin axes/gridlines, medium secondary curves, bold primary/ours curve)
-- Export-ready 300-600 DPI PNG + lossless vector PDF/SVG
+- Export-ready 600 DPI lossless PNG (PDF/TIF only on request)
 """
 
 import matplotlib as mpl
@@ -84,7 +84,8 @@ def apply_pub_style(palette_name: str = "morandi_soft", base_font_size: float = 
             "savefig.pad_inches": 0.08,
             # Typography (clean English sans-serif)
             "font.family": "sans-serif",
-            "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans", "Liberation Sans"],
+            "mathtext.fontset": "stixsans",
+            "font.sans-serif": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans"],
             "font.size": base_font_size,
             "axes.titlesize": base_font_size + 1.5,
             "axes.titleweight": "bold",

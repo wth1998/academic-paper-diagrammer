@@ -1,6 +1,6 @@
 # Routing Matrix: Paper Structure → Reference Sample & Task → Experimental Chart
 
-Use these two routing tables in Step 3 of `SKILL.md` to select exact reference anchors (`FW-01..SY-06`, `EX-01..EX-12`) and Python templates (`scripts/01_*.py..10_*.py`).
+Use these two routing tables in Step 1 of `SKILL.md` to select exact reference anchors (`FW-01..SY-06`, `EX-01..EX-12`) and Python templates (`scripts/01_*.py..10_*.py`).
 
 ---
 
