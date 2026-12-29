@@ -1,129 +1,95 @@
-# 跨学科顶刊论文绘图参考样本库与实战手册
+# 跨学科顶刊论文绘图黄金参考样本库与实战手册
 
 > [!IMPORTANT]
-> 本手册对应技能 **`academic-paper-diagrammer`**：48 张 Q1/Q2 顶刊样本（含 16 张总体框架图）、**设计先行的开放画布绘图流程**（Nano Banana 3 + 外科式图像编辑）、600 DPI Python 实验图模板，以及作为把关手段的独立审稿专家。默认交付 1 份高分辨率无损英文 `.png`。
+> 本手册对应技能 **`academic-paper-diagrammer`**：**24 张经用户代理首席设计总监（`chief-design-director`）全分辨率严审（全部 `≥ 8.0 / 10`）的顶刊黄金参考库**（23 张 `PUBLISHED-GOLD` + 1 张 `HOUSE-GOLD`）、**3 方向交互式构思选型**、**零方框 *Nature* 编辑部级精密矢量引擎（Track V）**、600 DPI Python 实验图模板（Track P），以及交付前 `≥ 9.0 / 10` 强制把关。默认交付 1 份 600 DPI 无损英文 `.png`。
 
 ---
 
-## 一、交接说明（已验证 / 已否决 / 待解决）
+## 一、核心工程结论（已验证 / 已否决）
 
-### 已验证的做法
-1. **首稿决定成败**：审稿人救不了烂骨架。动笔前写设计简报：叙事主线、**唯一主角**、词数预算（Fig. 1 约 30–50 词，真实参考 FW-01≈35、MD-02≈28）、同模块同色表、1–2 张参考锚点。
-2. **零方框开放画布**：纯白、≥45% 留白、无边框淡莫兰迪色雾分区、粗细曲线箭头、一个半透明 3D 等轴主角；禁止卡片+色条标题、等高网格、框套框、直角电路式箭头、`1 2 3 4` 圆点、剪贴画。
-3. **视觉与数学同构**：n 节点图 ↔ n×n 矩阵（对角线为空）；累积曲线在阈值前保持平直；损失箭头指向被训练的模型；发起者圆点在每条时间线上最先出现。
-4. **引擎路由**：框架/模型/机制图 → Nano Banana 3（≤2 张匹配参考，勿混 3 张以上；提示词里勿贴编号列表；用“保持 98% 不变，只改 N 处”迭代）；实验图 → Python；公式密集或要求矢量锐度 → HTML/SVG（辅助，非 Fig. 1 默认）。
-5. **评审流程**：主控先自测“眯眼测试”，通过后再请独立专家；分数仅供参考，用户视觉判断最高。
+### 已验证的核心做法
+1. **打牢参考地基（Gate 0）**：宁缺毋滥。任何参考图入库前必须经 `chief-design-director` 全分辨率盲审达到 `≥ 8.0 / 10`，彻底清除普通 PPT/Draw.io/拼写错误/廉价剪贴画样本；自研认证标杆（`HOUSE-GOLD`）显式标注且占比严格控制在 `≤ 15–20%`。
+2. **先读全文再给 3 个真差异构思方向（Gate 1）**：类比人类研究者翻阅顶刊找灵感的过程，先读完论文并检索黄金参考库，提出 **3 个真正不同视觉隐喻的构图方向**（杜绝“同一套素材换位置”的伪发散），让用户 5 秒定方向后再精雕细琢。
+3. **零方框 *Nature* 编辑部级精密矢量系统（Track V）**：
+   - 纯白画布 + `≥ 40%` 留白；用**单侧 `3px` 锚定色条 + 极浅无框色洗**和 `0.75pt` 发丝细线彻底取代四边硬方框。
+   - **真实科学/数据视觉原语**：白边散点残差图、白缝热力图、排序棒棒糖分布、1D 阈值刻度条、多轨迹突破曲线扇、印刷级堆叠分式与 `STIXGeneral` 数学斜体，配合零交叉半透明贝塞尔丝带。
+   - **2-Accent 克制配色**：约 85% 炭黑/灰白中性底色 + 最多 2 个权威强调色（默认深石油蓝 `#1B5278` + 标志朱红 `#C84B2B`，关系图/矩阵辅以静谧青 `#267365`），彻底杜绝 5 色泥浆配色。
+4. **分轨引擎路由**：结构化 ML/DL 方法框架、因果截断/时序/图与数学架构 → **Track V（零方框 *Nature* 精密矢量 SVG → 600 DPI PNG）**；真实实验数据图 → **Track P（Python Matplotlib 600 DPI）**；偏艺术概念/物理生物场景插画 → **Track A（Nano Banana 3，严格锚定 1–2 张 `PUBLISHED-GOLD` 参考）**。
+5. **用户代理总监把关（Gate 2）**：交付前必须经只读子 Agent `chief-design-director` 全分辨率对照黄金样本严审达到 **`READY_FOR_USER`（`≥ 9.0 / 10`）**，高密公式/数据图并联 `paper-fidelity-reviewer` 逐字核验。
 
-### 已否决的做法
-- 手写 HTML/SVG 矢量拼装的方框网格版 Fig. 1（盲审 98/97 仍被用户否决：死板、内容太细、重点不突出、AI 模板味重）。
-- 把盲审分数门槛（≥96/≥95）作为唯一停止条件。
-- 多参考图混合、单一参考照搬拓扑。
-- 在烂首稿上反复请专家“雕花”。
-
-### 待解决 / 后续可接手
-- Nano Banana 3 原生输出约 1344×756 JPEG（按 7 英寸宽约 192 DPI）；现行后处理为纯白清理 + 3× Lanczos + 轻度锐化 + PNG 600 DPI 元数据，并非真矢量锐度。
-- NB3 的文字精确性有限，需要逐字核对，或用 HTML/SVG 叠加文字层。
-- 目前没有自动化的“设计质量”检测，依赖眯眼测试与人工对照 Q1 样本板（`docs/boards/`）。
-- 测试论文可自行准备一篇含 3–5 个核心模块的方法论文做回归。
+### 已彻底否决的做法
+- 四边硬框 + 彩色标题条 + 等高卡片网格的“AI 仪表盘式”框架图。
+- 逼迫文生图模型绘制廉价漏斗、火柴人二叉树、粗黑边彩球、精确坐标轴或严格因果时间线。
+- 用“同一批图标重新排列”充当多方向构思（大同小异）。
+- 未经全分辨率总监审核就把普通 arXiv 图直接塞进参考库。
+- 生产者自审自批，或拿“技术忠实度高分”掩盖低劣视觉工艺。
 
 ---
 
-## 二、工作流
+## 二、端到端工作流
 
 ```mermaid
 flowchart TD
-    A["通读论文 + 独立专业判断"] --> B["设计简报: 主线 / 唯一主角 / 词数 / 配色表 / 参考锚点"]
-    B --> C{"图类型"}
-    C -->|"框架 / 模型 / 机制"| D["Nano Banana 3 开放画布首稿"]
-    C -->|"实验图"| E["Python Matplotlib 600 DPI"]
-    D --> F["外科式图像编辑迭代"]
-    F --> G{"眯眼测试通过?"}
-    G -->|"否"| D
-    G -->|"是"| H["独立专家审稿(参考性)"]
-    E --> H
-    H --> I["交付单一无损英文 PNG"]
+    A["通读论文全文 + 独立专业判断"] --> B["检索 24 张总监严审黄金参考库"]
+    B --> C["提出 3 个真差异视觉方向 (5秒用户定方向)"]
+    C --> D{"图类型与引擎路由"}
+    D -->|"结构化框架 / 因果 / 图 / 数学"| E["Track V: 零方框 Nature 精密矢量 (SVG -> 600 DPI)"]
+    D -->|"定量实验结果图"| F["Track P: Python Matplotlib (600 DPI)"]
+    D -->|"纯艺术概念 / 物理场景插画"| G["Track A: Nano Banana 3 (1-2 张 PUBLISHED-GOLD 参考)"]
+    E --> H["全分辨率自检 (零碰撞 / 零交叉 / 白字对比 / 因果保真)"]
+    F --> H
+    G --> H
+    H --> I["Gate 2: chief-design-director 严审 (>= 9.0/10)"]
+    I -->|"POLISH / REBUILD"| D
+    I -->|"READY_FOR_USER"| J["交付单一 600 DPI 无损英文 PNG"]
 ```
 
 ---
 
-## 三、5 套实测 Q1/Q2 顶刊低饱和配色体系（框架默认：`morandi_soft`）
+## 三、出版级配色体系（Track V 默认：`nature_editorial`）
 
-| 配色方案 ID | 适用期刊与学科气质 | 主色 (Ours/核心) | 辅色 (融合/交互) | 强调色 (反馈/重点) | 辅助暖色 | 中性灰 (基线) | 容器浅底 |
+| 配色方案 ID | 适用期刊与场景 | 主色 | 辅色 | 强调色 | 辅助中性 | 弱化灰 | 浅色无框洗底 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`morandi_soft`（框架默认）** | *Information Fusion* / *KBS* / *ESWA* / 通用 AI+X | `#4A6B82` | `#6E9887` | `#C97A63` | `#D4A76A` | `#959CA6` | `#F2F4F7` |
-| **`nature_clean`** | *Nature Comm.* / *NMI* / 综合科学 | `#2B5B84` | `#4E9A9A` | `#D96B43` | `#E0A458` | `#7F8C9A` | `#EDF3F8` |
-| **`finance_exec`** | *Financial Innovation* / *DSS* / 金融运筹 | `#1F4E79` | `#3D7A6E` | `#C85A32` | `#C79B3B` | `#8C96A0` | `#F0F3F6` |
-| **`ieee_crisp`** | *IEEE TKDE/TNNLS/TCSS/TII* / *ACM TIST* | `#26547C` | `#2A9D8F` | `#E06D53` | `#E9B44C` | `#6C757D` | `#EEF3F7` |
-| **`okabe_soft`** | 5–7 模型高区分度色弱友好实验对比 | `#0072B2` | `#009E73` | `#D55E00` | `#E69F00` | `#56B4E9` | `#F3F6FA` |
+| **`nature_editorial`（框架默认）** | *Nature* / *NMI* / *Nature Medicine* 零方框精密矢量 | `#1B5278` | `#267365` | `#C84B2B` | `#7D94A8` | `#8795A6` | `#F6F8FB` |
+| **`nature_clean`** | *Nature Comm.* / *NMI* 4–5 组实验曲线 | `#2B5B84` | `#4E9A9A` | `#D96B43` | `#E0A458` | `#7F8C9A` | `#EDF3F8` |
+| **`morandi_soft`** | *Information Fusion* / *KBS* / *ESWA* 柔和实验图 | `#4A6B82` | `#6E9887` | `#C97A63` | `#D4A76A` | `#959CA6` | `#F2F4F7` |
+| **`finance_exec`** | *Financial Innovation* / *DSS* / *EJOR* 金融运筹 | `#1F4E79` | `#3D7A6E` | `#C85A32` | `#C79B3B` | `#8C96A0` | `#F0F3F6` |
+| **`ieee_crisp`** | *IEEE TKDE/TNNLS/TCSS* / *ACM TIST* 高密对比 | `#26547C` | `#2A9D8F` | `#E06D53` | `#E9B44C` | `#6C757D` | `#EEF3F7` |
+| **`okabe_soft`** | 5–7 模型色弱友好高区分度曲线 | `#0072B2` | `#009E73` | `#D55E00` | `#E69F00` | `#CC79A7` | `#F3F6FA` |
 
 ---
 
-## 四、48 张 Q1/Q2 精选顶刊样本图板与选型索引
+## 四、24 张总监全分辨率严审黄金样本库（全部 `≥ 8.0 / 10`）
 
-### 1. 总体方法框架图（16 张：`FW-01` – `FW-16`）
+### 1. 顶刊编辑部级总览框架（`ED-01` – `ED-06`，6 张，全部 `≥ 9.0 / 10`）
 
-#### Part 1：`FW-01` – `FW-08`
+![01. Editorial Overview & Method Frameworks](boards/board_01_editorial_overview.png)
 
-![01A. Overall Method Frameworks Part 1](boards/board_01a_framework.png)
-
-#### Part 2：`FW-09` – `FW-16`
-
-![01B. Overall Method Frameworks Part 2](boards/board_01b_framework.png)
-
-| 编号 | 期刊来源 | 构图范式 | 最佳适用论文结构 |
-| :---: | :--- | :--- | :--- |
-| **FW-01** | *IEEE TKDE* (2026) | 三条浅色水平泳道 + 师生协同蒸馏 | 双分支/师生蒸馏、冻结 vs 可训练模块严格同色对比 |
-| **FW-02** | *Knowledge-Based Systems* (2026) | 三层递进 + 深蓝顶栏核心卡片区 | 表格/统计 ML、金融风控、含核心公式推导的 3 阶段架构 |
-| **FW-03** | *IEEE Transactions* (2026) | **总-分局部放大** (Overview + 3 Zoom-in) | 时序/缺失值/复杂多模块模型（上主干、下三细节放大盒） |
-| **FW-04** | *Nature Human Behaviour* (2024) | 5 列端到端交叉研究路线图 | AI+经管/行为决策/教育/体育全流程（数据→训练→SHAP 评估） |
-| **FW-05** | *IEEE TKDE* (2025) | **莫兰迪一体式因果解耦与去混杂框架** | 因果+深度学习、多模态缺失去偏（零编号连贯单画布典范） |
-| **FW-06** | *NeurIPS* (2026) | 左侧源栏 + 右侧迭代优化与记忆循环 | 自动工作流优化、自反思修复、跨轮记忆反馈框架 |
-| **FW-07** | Accepted Journal (2026) | 三栏彩边白底框架 (NL→条件→时序生成) | LLM + 结构化表格/时序生成，承载高密度 Schema 与曲线 |
-| **FW-08** | *ACM TIST* (2026) | 横向阶段流 + 对齐 Problem/Solution 矩阵 | 多阶段训练/微调总览，直观呈现每阶段痛点与对策 |
-| **FW-09** | *ESWA* (2026) | **莫兰迪双路平衡与门控融合表格回归** | 不平衡表格/信用风控/异常回归，数据级+算法级双路门控融合 |
-| **FW-10** | *IEEE Transactions* (2026) | **中轴垂直主干 + 左右双侧放大微调** | 大模型+时间序列预测（金融/电力/需求）、LoRA 轻量化微调 |
-| **FW-11** | *IEEE TNNLS* (2025) | **多跳图证据学习与不确定性融合一体流** | 图网络、级联违约风险、不确定性量化与可信决策融合 |
-| **FW-12** | *IEEE Transactions* (2025) | **上下双层超图学习 + 大模型桥接融合** | 推荐/实体关系超图 + LLM 语义桥接（等明度柔和莫兰迪四色） |
-| **FW-13** | *Nature Communications* (2026) | **三层极简大模型分层评估与聚合框架** | 教育评分、金融研报分析、多维度文本+指标综合风险分层 |
-| **FW-14** | *Nature Communications* (2026) | **同心嵌套多层治理/约束/决策概念框** | 经管/治理/合规/多层次约束理论模型（极简高级嵌套构图） |
-| **FW-15** | *IEEE TKDE* (2025) | **两阶段表格+LLM 粗筛与精排验证** | 金融财报数值核对、表格问答、两阶段检索-精排交叉建模 |
-| **FW-16** | *IEEE TNNLS* (2026) | **极简端到端掩码时序自编码主干** | 自监督时序预训练、传感器/金融/体育序列重建（极致清爽零外框） |
+| 编号 | 级别 / 总监分 | 来源 | 核心构图与工艺基因 (Craft DNA) |
+| :---: | :---: | :--- | :--- |
+| **ED-01** | `PUBLISHED-GOLD` · `9.0` | *Nature*-Style Preprint (OMNI-P3x) | 零方框 `0.5pt` 发丝线、白边散点微图、炭黑+朱红极克制全景总览 |
+| **ED-02** | `PUBLISHED-GOLD` · `9.0` | *Nature Medicine* Preprint (MedWorld) | 三层极淡无边框架构带 + 精致局部放大窗，零厚重描边 |
+| **ED-03** | `PUBLISHED-GOLD` · `9.0` | *Nature Medicine* Preprint (MedWorld Fig.2) | 单侧 `3px` 色条无框区域 + 丝滑半透明贝塞尔映射宽丝带 |
+| **ED-04** | `PUBLISHED-GOLD` · `9.0` | *Nature*-Style Clinical AI (RiskRoute) | 两阶段不确定性门控路由 + 印刷级堆叠数学分式指标 |
+| **ED-05** | `PUBLISHED-GOLD` · `9.0` | *Nature Human Behaviour* (2024) | 5 列端到端交叉实证路线图（问题空间→数据→训练→SHAP 归因） |
+| **ED-06** | `HOUSE-GOLD` · `9.3` | Certified Precision Vector (LLR) | 严格因果防火墙（`t = τ₀`）+ 离线/在线双相 + 图-矩阵同构 + 零交叉丝带与事后级联扇 |
 
 ---
 
-### 2. ML/DL 模型结构图（`MD-01` – `MD-07`，7 张）
+### 2. 范式对比与连续时间演化（`CT-01` – `CT-05`，5 张，`8.0–9.0 / 10`）
 
-![02. ML/DL Model Architectures Showcase](boards/board_02_model.png)
+![02. Paradigm Contrast & Temporal Evolution](boards/board_02_contrast_temporal.png)
 
-### 3. 核心算法与机制原理图（`MC-01` – `MC-07`，7 张）
+### 3. 核心机制、模型与多智能体闭环（`MC-01` – `MC-04`, `SY-01` – `SY-02`，6 张，`8.0–9.5 / 10`）
 
-![03. Core Mechanisms & Principles Showcase](boards/board_03_mechanism.png)
+![03. Core Mechanisms, Models & Agent Loops](boards/board_03_mechanism_system.png)
 
-### 4. 系统架构与多角色协作流程图（`SY-01` – `SY-06`，6 张 — 按需用于偏系统平台/多智能体论文）
+### 4. 出版级实验结果图（`EX-01` – `EX-07`，7 张，`8.0–9.0 / 10`）
 
-![04. System Architectures & Workflows Showcase](boards/board_04_system.png)
+![04. Publication-Grade Experimental Charts](boards/board_04_experiment.png)
 
-### 5. 任务导向型实验结果图（`EX-01` – `EX-12`，12 张）
+### 5. 10 套 600 DPI Python 实验图模板
 
-![05. Task-Aware Experimental Charts Showcase](boards/board_05_experiment.png)
+![05. Verified Executable Python Experimental Chart Templates](boards/board_05_python_templates.png)
 
-#### 任务类型 → 推荐实验图组合速查表
-
-| 论文核心任务类型 | 推荐实验图组合（2–3 种互补） | 对标顶刊样本 | 对应可执行 Python 模板 |
-| :--- | :--- | :---: | :--- |
-| **多指标综合分类/通用评测** | ① 跨数据集分组柱状+误差棒 ② 多维雷达图（单图/分面） ③ 混淆矩阵热力图 | `EX-01`, `EX-02`, `EX-12` | `06_grouped_bar_benchmark.py`<br>`01_radar_multimetric.py`<br>`04_annotated_heatmap.py` |
-| **时序/需求/金融价格预测** | ① 多步预测拟合+95%置信带+局部放大窗 ② 多数据集敏感性/步长曲线 ③ 时序+SHAP 联合图 | `EX-05`, `EX-11` | `02_timeseries_forecast_ci.py`<br>`05_ablation_sensitivity.py` |
-| **金融/管理/教育可解释性归因** | ① 双栏全局重要性+SHAP 蜂群图 ② 极简水平棒棒糖排序 ③ 相关性/注意力热力图 | `EX-03`, `EX-04`, `EX-05` | `03_shap_feature_attribution.py`<br>`04_annotated_heatmap.py` |
-| **消融实验 & 超参稳健性（必画）** | ① 瀑布增益拆解图或双栏消融+敏感性曲线 ② 多基准发散差值热力矩阵（带 `*` 显著性） | `EX-06`, `EX-07`, `EX-11` | `05_ablation_sensitivity.py`<br>`04_annotated_heatmap.py` |
-| **表征学习 / 聚类 / 领域迁移** | ① 对比式 UMAP/t-SNE 嵌入散点（含置信椭圆与轮廓系数） ② ID vs OOD 迁移对比 | `EX-12`, `FW-04` | `07_embedding_tsne_umap.py`<br>`06_grouped_bar_benchmark.py` |
-| **跨组/跨折统计分布检验** | ① 云雨图（半小提琴+箱线+原始散点） ② 45° 对角线逐样本胜负散点 | `EX-10` | `08_raincloud_distribution.py` |
-| **多目标优化 / 精度-效率权衡** | ① 帕累托前沿与精度-时延气泡图 ② 四合一综合优化与鲁棒性面板 | `EX-08`, `EX-12` | `09_pareto_tradeoff.py`<br>`06_grouped_bar_benchmark.py` |
-| *（小众按需）***总量守恒分流/迁徙** | 仅在“流入总量 = 流出总量”的资金/物料/能量流转场景选用：极简莫兰迪细柱桑基图 | `EX-09` | `10_sankey_flow.py` |
-
----
-
-## 五、10 套 600 DPI Python 实验图模板预览
-
-全部 10 套脚本默认导出单一 **600 DPI 无损 PNG**，内置 5 套顶刊配色（默认 `morandi_soft`）：
-
-![06. Verified Executable Python Experimental Chart Templates](boards/board_06_python_templates.png)
+> 完整离线交互式检索与 HEX 色卡复制画廊：直接用浏览器打开 [gallery.html](gallery.html)。

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Fetch one or more curated Q1/Q2 reference figures (by code like FW-05, MD-02, EX-01)
-into a clean local directory ready to pass into generate_image(ImagePaths=[...]).
+"""Fetch one or more Director-audited Gold reference figures (by code like ED-01, ED-03, MC-01, EX-04)
+into a clean local directory ready to inspect or pass into generate_image(ImagePaths=[...]).
 
 Checks local cache first, then downloads directly from the permanent Open Access source URL
 recorded in references/sample_catalog.json, compositing any transparency onto pure #FFFFFF.
@@ -74,8 +74,8 @@ def fetch_codes(codes: list[str], out_dir: Path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Fetch curated Q1/Q2 reference images by code.")
-    parser.add_argument("codes", nargs="+", help="Sample codes e.g. FW-05 MD-02 EX-01")
+    parser = argparse.ArgumentParser(description="Fetch Director-audited Gold reference images by code.")
+    parser.add_argument("codes", nargs="+", help="Sample codes e.g. ED-01 ED-03 MC-01 EX-04")
     parser.add_argument("--out", default="/tmp/fig_refs", help="Output directory")
     args = parser.parse_args()
     fetch_codes(args.codes, Path(args.out))

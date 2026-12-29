@@ -2,19 +2,19 @@
 
 # academic-paper-diagrammer
 
-**面向计算机跨学科机器学习/深度学习论文的端到端出版级科研绘图 Agent Skill**
+**面向计算机与 AI+X 跨学科论文的 *Nature* 编辑部级科研绘图 Agent Skill**
 
-[![简体中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-4A6B82?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/Language-English-959CA6?style=for-the-badge)](./README_EN.md)
+[![简体中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1B5278?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/Language-English-8795A6?style=for-the-badge)](./README_EN.md)
 
-*发来一篇完整论文（中文或英文），提出需求，直接收获不死板、无“AI 模板味”、默认全英文的高分辨率无损顶刊级成品图*
+*发来完整论文（中文或英文）与需求，5 秒锁定构思方向，直接收获零方框、无“AI 模板/剪贴画味”、经用户代理首席设计总监 `≥ 9.0/10` 严审的 600 DPI 无损英文顶刊成品图*
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> **对使用者完全无感（黑盒体验）**：你不需要关心底层什么时候调用 Nano Banana 3、什么时候切 Python 代码、什么时候切入 HTML/SVG 精修，也不需要操心内部审图与重画——你只管给论文和需求，中间所有选型、权衡、审图、辩论与细节打磨全部由 Skill 内部自主完成，默认交付 **1 份高分辨率无损英文 `.png`**（代码与矢量图默认 **600 DPI**）。
+> **对使用者低摩擦，对质量零妥协**：先通读全文并基于 24 张总监严审黄金样本提供 **3 个真差异视觉方向**供你 5 秒选择；确定方向后，底层矢量精密排版、600 DPI Python 实验绘图、以及交付前 `chief-design-director` 像素级把关全部由 Skill 自动完成，默认交付 **1 份 600 DPI 无损英文 `.png`**。
 
 ---
 
@@ -24,36 +24,32 @@
 <tr>
 <td width="50%" valign="top">
 
-### 1. 设计先行 + 零方框开放画布
-- **先写设计简报再动笔**：一条叙事主线、**唯一主角模块**、Fig. 1 词数预算 30–50 词、同模块同色配色表、1–2 张对标参考。首稿质量决定约 80% 的成图效果。
-- **总体框架 / 模型 / 机制图**：用 **Nano Banana 3** 做开放画布（纯白、≥45% 留白、无边框莫兰迪色雾分区、粗细曲线箭头、一个半透明 3D 主角），再用“保持 98% 不变，只改这 N 处”的外科式图像编辑迭代。
-- **实验结果图**：**Python Matplotlib** 基于论文真实数据 600 DPI 渲染，杜绝数据幻觉；公式/排版极密的场景用 HTML/SVG 辅助。
+### 1. 3 方向交互式构思 + 24 张总监严审黄金参考库
+- **先找灵感再落笔**：通读全文后对照黄金参考图板提出 **3 个真正不同视觉隐喻的构图方向**（严禁“换个顺序摆同样方框”的伪发散），用户 5 秒定方向。
+- **地基零妥协（Gate 0）**：全部参考图经 `chief-design-director` 全分辨率盲审达到 `≥ 8.0/10`，涵盖 23 张 *Nature* / *Nature Medicine* / *Nature Human Behaviour* / *NMI* / *Nature Comm.* / *NeurIPS* / *IEEE* `PUBLISHED-GOLD` 原图 + 1 张 `HOUSE-GOLD`（`9.3/10`）认证精密矢量标杆。
 
 </td>
 <td width="50%" valign="top">
 
-### 2. 先过“眯眼测试”，再请独立审稿
-- 主控先对照 Q1 样本板自测（主角突出？留白足？词数达标？像不像 PPT 流程图？），不过关直接重画。
-- 通过后才拉起 `paper-fidelity-reviewer`（逻辑/箭头/拼写）与 `journal-aesthetics-critic`（对照 Q1 原图）两位只读专家；他们的分数仅供参考，**方框流程图综合征、词数超标、无主角、剪贴画/编号圆点、照搬参考拓扑**一律判 `REBUILD`。
-- 人的视觉判断高于任何分数。
+### 2. 零方框 *Nature* 编辑部级精密矢量系统
+- **结构化 ML/DL 方法、因果/时序/图与数学架构（Track V）**：彻底抛弃四边硬框与廉价剪贴画（漏斗/火柴人树/粗黑边球），采用单侧 `3px` 锚定色条 + 极浅无框色洗、`0.75pt` 发丝细线、`STIXGeneral` 数学排版与堆叠分式、真实散点/白缝热力图/排序棒棒糖/多轨迹扇与零交叉贝塞尔丝带，真 600 DPI 无损输出。
+- **定量实验图（Track P）**：Python Matplotlib 600 DPI 零幻觉精确绘图；纯艺术概念/物理场景插画按需调用 Nano Banana 3（Track A）。
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 3. 独立专业判断 & 复杂场景自主兜底
-- **质疑不合理需求**：如果把几十个公式硬塞单栏、把 10 个模型挤进一张雷达图或要求编造实验数据，先专业指出审稿风险并给出更优方案。
-- **模糊需求自主补全**：仅给整篇论文说“画张图”时，自动定位全篇最核心的 Fig. 1 总体框架并构建。
-- **草图重绘 & 全篇配色统一**：支持把粗糙 PPT/手绘草图按顶刊质感重画，并锁定全篇多图的“同模块同色”体系。
+### 3. 用户代理首席设计总监（`chief-design-director`）把关
+- 永久内置只读子 Agent **`chief-design-director`** 充当“严苛审稿人 + 顶刊美编总监”，在交付前全分辨率逐像素检查碰撞、线交叉、白字对比度、因果逻辑漏洞与廉价元素。
+- **硬门槛**：仅当总监给出 **`READY_FOR_USER`（`≥ 9.0 / 10`）** 才允许交付，复杂公式/表格图同步并联 `paper-fidelity-reviewer` 逐字核验。
 
 </td>
 <td width="50%" valign="top">
 
-### 4. 48 张 Q1/Q2 离线顶刊样本库
-- 聚焦 **AI + 交叉学科**（金融、供应链、体育、教育、管理、社科、医疗、能源等），刻意剔除纯 CV 实拍与网络安全协议图。
-- 精选自 *Nature Communications*、*Nature Machine Intelligence*、*Nature Human Behaviour*、*IEEE TKDE / TNNLS / TON*、*ACM TIST*、*Information Fusion*、*KBS*、*ESWA*、*Financial Innovation* 等期刊。
-- 内含 **16 张总体方法框架图** + 7 张模型结构 + 7 张原理机制 + 6 张系统流程 + 12 张多任务实验结果图 + 10 套 600 DPI Python 模板。
+### 4. 独立专业判断 & 全篇视觉一致
+- **主动质疑不合理约束**：面对“一栏硬塞几十公式”“10 模型挤单张雷达图”“编造缺失指标”等高拒稿风险诉求，直接说明审稿隐患并给出顶刊替代方案。
+- **草图重绘 & 全篇同色**：将粗糙 PPT/手绘草图按拓扑重建为顶刊质感，并确保同一篇论文所有图共享同一套模块→配色与数学符号体系。
 
 </td>
 </tr>
@@ -61,20 +57,20 @@
 
 ---
 
-## 精选样本与模板预览
+## 黄金参考样本与模板预览
 
 <details open>
-<summary><b>展开 / 收起：总体方法框架图代表样本（部分：FW-09 – FW-16）与 10 套 600 DPI 莫兰迪实验图模板</b></summary>
+<summary><b>展开 / 收起：顶刊编辑部级总览黄金样本（ED-01 – ED-06，全部 ≥ 9.0/10）与 10 套 600 DPI Python 实验图模板</b></summary>
 
 <p align="center">
-  <img src="docs/boards/board_01b_framework.png" alt="Overall Method Frameworks Showcase" width="96%" />
+  <img src="docs/boards/board_01_editorial_overview.png" alt="Editorial Overview Gold Samples (ED-01 to ED-06)" width="96%" />
 </p>
 
 <p align="center">
-  <img src="docs/boards/board_06_python_templates.png" alt="600 DPI Python Experimental Chart Templates" width="96%" />
+  <img src="docs/boards/board_05_python_templates.png" alt="600 DPI Python Experimental Chart Templates" width="96%" />
 </p>
 
-> 完整 7 张分类高清展示板与选型对照表见 [docs/PLAYBOOK.md](docs/PLAYBOOK.md)，离线交互式画廊直接用浏览器打开 [docs/gallery.html](docs/gallery.html)。
+> 完整 5 张高清展示板与选型索引见 [docs/PLAYBOOK.md](docs/PLAYBOOK.md)，离线交互式画廊直接用浏览器打开 [docs/gallery.html](docs/gallery.html)。
 
 </details>
 
@@ -88,21 +84,21 @@ academic-paper-diagrammer/
 ├── README.md                     # 中文文档（默认）
 ├── README_EN.md                  # English Documentation
 ├── references/
-│   ├── aesthetic_rules.md        # 独立审美判断原则、四大铁律与 5 套 Q1/Q2 HEX 配色
-│   ├── reviewer_prompts.md       # 双盲审子 Agent 提示词与跨专家辩论协议
-│   ├── task_to_chart_matrix.md   # 48 样本构图选型与任务→实验图组合矩阵
-│   └── sample_catalog.json       # 48 张顶刊样本元数据、原文链接与 HEX 色卡
+│   ├── aesthetic_rules.md        # Nature 零方框精密矢量美学规范、反剪贴画红线与 6 套出版配色
+│   ├── reviewer_prompts.md       # 用户代理 chief-design-director 三重闸门与 paper-fidelity-reviewer 协议
+│   ├── task_to_chart_matrix.md   # 24 黄金样本构图路由与任务→实验图组合矩阵
+│   └── sample_catalog.json       # 24 张黄金样本元数据、总监评分、工艺基因与 HEX 色卡
 ├── scripts/
-│   ├── fetch_reference.py        # 离线优先参考图定位脚本（自动优先读取 resources/samples/）
-│   ├── render_svg_pub.py         # 精准矢量 SVG → 600 DPI 无损 PNG 渲染器
+│   ├── fetch_reference.py        # 离线优先参考图定位脚本（自动读取 resources/samples/）
+│   ├── render_svg_pub.py         # 精准矢量 SVG → 真 600 DPI 无损 PNG 渲染器
 │   ├── pub_style.py              # 600 DPI 单 PNG 出版级 Matplotlib 样式模块
 │   └── 01_*.py ... 10_*.py       # 10 套可执行 600 DPI 实验绘图脚本模板
 ├── resources/
-│   └── samples/                  # 48 张离线高清 Q1/Q2 顶刊原图（按 5 大类归档）
+│   └── samples/                  # 24 张总监严审离线高清黄金参考原图（5 大类）
 └── docs/
     ├── PLAYBOOK.md               # 完整中文实战手册与选型索引
-    ├── gallery.html              # 本地双击即可打开的离线交互式 48 图样本画廊
-    └── boards/                   # 7 张高清分类总览图板
+    ├── gallery.html              # 本地双击即可打开的离线交互式 24 图黄金样本画廊
+    └── boards/                   # 5 张高清分类总览图板
 ```
 
 ---
@@ -111,40 +107,25 @@ academic-paper-diagrammer/
 
 ### 1. 克隆到你的本地 Skill 目录
 
-- **Antigravity 本地全局生效（推荐，所有论文目录通用）**：
+- **Antigravity 本地全局生效（推荐）**：
   ```bash
   git clone https://github.com/wth1998/academic-paper-diagrammer.git ~/.gemini/config/skills/academic-paper-diagrammer
   ```
-  > Windows PowerShell 路径：`git clone https://github.com/wth1998/academic-paper-diagrammer.git "$HOME\.gemini\config\skills\academic-paper-diagrammer"`
-
 - **仅在单篇论文工作区内生效**：
   ```bash
   git clone https://github.com/wth1998/academic-paper-diagrammer.git <你的论文目录>/.agents/skills/academic-paper-diagrammer
   ```
 
-- **其他兼容 Agent Skills 标准的本地工具**：同样克隆至 `~/.claude/skills/academic-paper-diagrammer` 或 `<项目>/.cursor/skills/academic-paper-diagrammer`。
-
 ### 2. 安装 Python 依赖（一次性）
 
 ```bash
 pip install matplotlib seaborn numpy scipy pillow playwright
-# 若本机未安装 Chrome，可选执行：
 playwright install chromium
 ```
 
 ### 3. 日常使用方式
 
-安装完成后，在新对话里直接附上论文全文（PDF / Word / Markdown / 文本皆可）并提出诉求即可：
+直接附上论文全文（PDF / Markdown / 文本）或数据表提出诉求即可：
 - *“这是我写的论文初稿，帮我绘制图 1 总体方法框架图。”*
-- *“根据论文表 2 和表 3 的真实实验数据，帮我选最合适的图表类型绘制实验对比图和消融图。”*
-- *“附件是我自己用 PPT 画的模型草图和正文第三章，帮我重画成顶刊风格的模型架构图。”*
-
-### 4. 定期维护与更新
-
-```bash
-# 本地新增样本或微调规则后，一键同步到 GitHub
-git add . && git commit -m "Update samples or aesthetic rules" && git push
-
-# 在其他电脑拉取最新技能库
-git pull
-```
+- *“根据论文表 2 和表 3 的真实实验数据，帮我选最合适的图表类型绘制 600 DPI 对比图和消融图。”*
+- *“附件是我用 PPT 画的模型草图和第三章方法，帮我重画成 Nature 风格的模型架构图。”*

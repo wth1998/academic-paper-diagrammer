@@ -1,52 +1,72 @@
-# Aesthetic Rules — Open-Canvas Art Direction
+# Aesthetic Rules — *Nature*-Editorial Zero-Box Craft System
 
-Distilled from 48 audited Q1/Q2 figures (Nature Comm., NMI, IEEE TKDE/TNNLS, Information Fusion, KBS, ESWA…) and from live rejection feedback on box-style drafts.
+Distilled from our 24-sample Director-audited Gold Reference Library (*Nature*, *Nature Medicine*, *Nature Human Behaviour*, *Nature Machine Intelligence*, *Nature Communications*, *NeurIPS*, *IEEE Transactions* — every sample full-resolution vetted `>= 8.0/10`) and live visual critiques.
 
-## 1. Core Laws
+---
 
-1. **Design first.** Draft quality is 80% of the result; reviewers cannot fix a bad skeleton. Write the design brief (SKILL.md Step 1) before drawing.
-2. **Zero-box open canvas.** Pure `#FFFFFF`, ≥ 45% white space. Group with borderless pale Morandi "mist" zones, never outlined containers.
-3. **Word budget.** Fig. 1 ≈ 30-50 words (real refs: FW-01 ≈ 35, MD-02 ≈ 28). No tables, metrics, hyper-parameters, multi-line equations or bottom legend box. Only short symbols (τ₀, k₀, Ω_k, φ(f)).
-4. **Single hero.** Exactly one core-method object is sculptural (soft 3D isometric, translucent, deepest color, ~2× weight). Everything else stays light and flat.
-5. **Graceful flow.** Curved arrows of varied weight: thick navy primary flow, thin dashed auxiliary / loss paths. No 90° circuit-style elbows.
-6. **1-to-1 color bijection.** Same module = same color everywhere (and across figures). Example: slate-blue = context, terracotta = account role, sage-teal = graph / lookup, navy = main model + online flow, muted rose = offline loss / cutoff. Concatenated vector bands match their incoming arrow colors.
-7. **Visual-to-math isomorphism.** n-node graph ↔ n×n matrix with empty diagonal; cumulative curves monotone and flat until the threshold dot; loss arrow points INTO the model; the originator dot comes first on every timeline.
-8. **Typography.** One clean sans-serif (Arial / Helvetica / Liberation Sans), 2-3 size tiers, legible at column width.
+## 1. Core Editorial Laws (Why *Nature* Figures Look Effortless)
 
-## 2. Anti-List (any hit → rebuild, not patch)
+1. **Zero 4-sided thick boxes.** Pure `#FFFFFF` canvas with generous whitespace (`>= 40%`). Group regions using ultra-light borderless alabaster/blush/mist tonal washes (`#F6F8FB`, `#FDF0EC`, `#EBF3F8`) anchored on **ONE edge only** by a crisp `3px` accent bar (inspired by `ED-03` & `ED-06`) and separated by `0.75pt` hairline rules (`#DCE3EC`).
+2. **Real scientific & data primitives — ZERO clipart.** Replace kitchen funnels, stick-figure binary trees, robot/brain icons, and thick-outlined colored balls with authentic scientific graphics:
+   - White-haloed borderless scatter plots with residual arrows (`ED-01`, `ED-06`)
+   - White-gap heatmaps with crisp diagonal slashes and white-on-dark numerals (`ED-06`, `EX-03`)
+   - Ranked lollipop/stem distributions with dashed cutoff gates (`ED-06`)
+   - Calibrated 1D threshold tracks & proportional compression bars (`ED-04`, `ED-06`)
+   - Multi-trajectory breakout fans & continuous horizontal time spines (`CT-01`, `ED-06`)
+   - True stacked typographic fractions (`out(k) − in(k)` over `out(k) + in(k)`) and `STIXGeneral` italic math (`ED-04`, `MC-01`)
+3. **2-accent editorial color restraint.** Keep ~85% of the canvas crisp charcoal ink (`#161E2E`), slate neutral (`#475569` / `#8795A6`), and pure white. Reserve **at most 2 signature semantic accents** (e.g., Deep Petrol `#1B5278` + Signature Vermilion `#C84B2B`, with optional Muted Teal `#267365` strictly for relational/graph primitives) — never muddy 5-color Morandi soup.
+4. **1-to-1 semantic color bijection.** Identical concepts, streams, and stacked vector bands MUST share the exact same HEX color across the entire figure (and across all figures in one paper).
+5. **Silky flow, zero X-crossings.** Order upstream outputs and downstream destination lanes top-to-bottom so primary arrows and translucent Bezier ribbons (`ED-03`) NEVER cross each other. Reserve bold straight/curved strokes for primary inference flow and fine dashed strokes for pre-cutoff lookups, thresholds, or offline training brackets.
+6. **Strict visual-to-math & causal isomorphism.**
+   - An $n$-node directed graph matches an $n \times n$ matrix with empty/slashed diagonal and matching row/column weights.
+   - Any causal firewall (`t = τ₀`) is sacrosanct: offline training brackets stay strictly to its left (`t < τ₀`); real-time routing features enter strictly at `t = τ₀`; unobserved post-hoc trajectories start flat at `τ₀` and evolve strictly to its right (`t > τ₀`) with zero back-leaking arrows.
+   - Variable notation and italicization stay 100% uniform (`Time t` matches `t = τ₀`, `t < τ₀`, `t > τ₀`; math variables `f`, `k`, `s_ψ(f)`, `φ(f)`, `R(f)` are consistently italic).
+7. **Clear focal hierarchy & metric anchors.** One unmistakable visual centerpiece pulls the eye within 3 seconds; anchor key claims cleanly in header strips or card footers (e.g. `0.0016 ms / frame · 0 tokens`) rather than verbose paragraphs.
+8. **Typography discipline.** Pair one crisp sans-serif (`Liberation Sans` / `Helvetica Neue` / `Arial`) with `STIXGeneral` serif math (`Regular`, `Italic`, `Bold`). Keep 3 clean size tiers, generous vertical padding, and razor-sharp white-on-dark contrast (`#FFFFFF` text whenever fill luminance is dark).
 
-| Forbidden | Do instead |
+---
+
+## 2. Anti-List (Any Hit → Rebuild, Never Patch)
+
+| Forbidden ("AI Template / Cheap Clipart") | Do Instead (*Nature* Editorial Craft) |
 | :--- | :--- |
-| Dashboard cards with colored header strips; equal-height multi-column grids; boxes-in-boxes | Open canvas, mist zones, one hero |
-| `1 2 3 4` badges, ①②③, decorative `(a)(b)(c)` grids on a flow that is not strictly sequential | Let position and arrows carry the order. Use `(a)/(b)` only for a genuine overview + zoom-in or paired panels |
-| Clipart, humans, robots, glowing brains, pitch-deck icons | Abstract geometry: cube, prism, funnel, slab, curves, dots |
-| Cargo-cult cloning a reference's topology | Borrow feel only; topology from this paper's data flow |
-| Over-dense detail, everything equally loud | Cut words, promote the hero |
-| Neon glow, rainbow gradients, heavy drop shadows, over-bleached mud | Low-saturation tints, soft translucency |
-| 3+ reference images in one NB3 call | 1-2 matched refs |
+| 4-sided boxed dashboard cards with colored title banners, boxes-in-boxes, equal grids | Pure white canvas, single-edge `3px` accent bar + ultra-light borderless wash + `0.75pt` hairlines |
+| Thick dark comic outlines around circles, bars, dots, or heatmap cells | Borderless fills or delicate `0.7px` white halos (`stroke="#FFFFFF"`) |
+| Kitchen funnels, stick-figure trees, cartoon brains/robots, pitch-deck clipart | Real proportional bars, ranked stem plots, calibrated 1D strips, white-gap heatmaps, real trajectory curves |
+| `1 2 3 4` numbered badges or gratuitous `(a)(b)(c)` grids on a continuous flow | Let spatial rhythm, alignment, and arrows carry sequence; use `(a)/(b)` only for genuine zoom-ins or independent panels |
+| Crossing arrows (X-crossings) or labels intersecting vertical firewall/axis lines | Reorder target cards vertically to eliminate crossings; align labels on clean open typographic spines |
+| Muddy 5-color rainbow / over-bleached pastel soup | 85% crisp charcoal/slate/white + max 2 authoritative semantic accents |
+| Asking Nano Banana 3 to render exact axes, matrices, causal timelines, or dense math | Use **Track V (Zero-Box Precision Vector SVG → 600 DPI PNG)** |
+| Mixing 3+ reference images in one NB3 call or cloning reference topology | Borrow craft DNA & whitespace only from 1–2 matched Gold References |
 
-## 3. Track A (Nano Banana 3) Prompt Recipes
+---
 
-- **First prompt**: pure white canvas; ~45-50% whitespace; borderless pale mist zones (name the hex colors); curved flow arrows thick/thin; ONE sculptural isometric translucent hero (name it); list the exact English labels allowed (≈ 30 words) and say "no other text". Refs: 1-2 anchors, say "use for feel only, do not copy layout".
-- **Surgical edit** (primary iteration tool): *"Keep 98% identical to the previous image. Make only these N fixes: …"* Examples: add k₀ marker on all three timelines; make the 4×4 matrix diagonal empty and shade row 1; make the loss arrow point up into the cube; place the breakout dot on the flat baseline.
-- **Garbled text**: *"Keep layout and palette identical; replace '[garbled]' with '[Exact Term]' in razor-sharp sans-serif; widen padding."*
-- **Color drift**: restate the module→hex map and change only the offending element.
-- **Style drift / copied reference elements**: strip inherited icons; keep only whitespace and weight feel.
-- Never paste numbered lists (digits leak onto the canvas). After 2-3 failed edits on one defect, regenerate from a cleaner prompt.
+## 3. Engine-Specific Craft Recipes
 
-## 4. Palettes (pick by figure type; default `morandi_soft` for open-canvas frameworks)
+### Track V — Zero-Box *Nature*-Editorial Precision Vector (Primary for Structured ML/DL & Causal Frameworks)
+- **Canvas & SVG hygiene**: Set default ink on `<svg fill="#161E2E">` — NEVER put `text { fill: #161E2E; }` in `<style>` (CSS rules override SVG presentation `fill="#FFFFFF"` on dark cells/nodes!).
+- **Fonts**: Embed local `STIXGeneral` (`Regular`, `Italic`, `Bold`) via `@font-face` alongside `Liberation Sans`.
+- **Render**: `python3 scripts/render_svg_pub.py <in.svg> <out.png> --scale 4.0 --pad 32` → lossless true 600 DPI PNG.
+- **Exemplars**: `ED-01`, `ED-03`, `ED-04`, `ED-06`, `MC-01`.
 
-| Palette ID | Best Venues & Scenarios | Core HEX Swatches (Primary / Secondary / Accent / Warm / Neutral / Light Fill) | AI Prompt Color Descriptor |
-| :--- | :--- | :--- | :--- |
-| **`morandi_soft` (Default for Frameworks)** | *Information Fusion*, *KBS*, *ESWA*, General AI+X frameworks & 2–4 series charts | `#4A6B82` / `#6E9887` / `#C97A63` / `#D4A76A` / `#959CA6` / `#F2F4F7` | `low-saturation Morandi editorial palette of dusty denim blue, muted sage green, dusty rose-terracotta, warm sand, light stone-gray containers on pure white` |
-| **`nature_clean`** | *Nature Comm.*, *NMI*, General Science & crisp 4–5 series experimental plots | `#2B5B84` / `#4E9A9A` / `#D96B43` / `#E0A458` / `#7F8C9A` / `#EDF3F8` | `restrained Nature-journal palette of muted steel blue, soft sage-teal, warm terracotta accents, pale ice-blue fills on pure white` |
-| **`finance_exec`** | *Financial Innovation*, *DSS*, *EJOR*, Econ/Finance/Ops | `#1F4E79` / `#3D7A6E` / `#C85A32` / `#C79B3B` / `#8C96A0` / `#F0F3F6` | `executive academic palette of deep navy blue, muted forest teal, restrained burnt sienna, soft ochre gold, crisp neutral gray` |
-| **`ieee_crisp`** | *IEEE TKDE/TNNLS/TCSS/TII*, *ACM TIST* dense technical systems | `#26547C` / `#2A9D8F` / `#E06D53` / `#E9B44C` / `#6C757D` / `#EEF3F7` | `crisp IEEE Transactions flat vector palette of deep cobalt navy, clean muted cyan-teal, restrained coral, cool slate gray` |
-| **`okabe_soft`** | Dense 5–7 model experimental curves requiring maximum distinguishability | `#0072B2` / `#009E73` / `#D55E00` / `#E69F00` / `#CC79A7` / `#F3F6FA` | `colorblind-safe Okabe-Ito academic palette softened for publication clarity` |
+### Track A — Nano Banana 3 (Conceptual / Illustrated / Organic Teasers Only)
+- Use ONLY when soft editorial illustration shines (3D manifold shells, physical/clinical scenes, high-level conceptual metaphors) without exact axes/matrices/causal cutoffs.
+- Pass 1–2 `PUBLISHED-GOLD` references (`ED-01`, `ED-02`, `MC-02`). Specify pure `#FFFFFF` background, ≥ 45% whitespace, exact allowed English labels (≤ 35 words), and `"use references for visual restraint and craft only; zero cartoon icons, zero thick black borders"`.
+- Iterate via surgical edits (*"Keep 98% identical. Make only these N fixes..."*); switch to Track V if geometry or text drifts after 2 edits.
 
+### Track P — Python Matplotlib 600 DPI (Mandatory for All Quantitative Charts)
+- Import `scripts/pub_style.py` (`Liberation Sans`, `mathtext.fontset="stixsans"`, top frameless legend, Unicode minus, `dpi=600` single lossless PNG).
+- Never invent or smooth over missing manuscript numbers.
 
-Dense 5-7 curve charts: switch to `nature_clean`, `ieee_crisp` or `okabe_soft` for distinguishability.
+---
 
-## 5. Track B Charts
+## 4. Curated Publication Palettes
 
-Same-module-same-color, top frameless legend, Unicode minus, Liberation Sans, `mathtext.fontset="stixsans"`, 600 DPI single PNG, ≥ 35% breathing space, never invented data.
+| Palette ID | Best Venues & Scenarios | Core HEX Swatches (Primary / Secondary / Accent / Warm / Neutral / Soft Wash) |
+| :--- | :--- | :--- |
+| **`nature_editorial` (Default for Track V)** | *Nature*, *NMI*, *Nature Medicine*, Zero-Box Precision Vector Frameworks | `#1B5278` (Deep Petrol) / `#267365` (Relational Teal) / `#C84B2B` (Signature Vermilion) / `#7D94A8` (Cool Slate) / `#8795A6` (Muted Ink) / `#F6F8FB` (Alabaster Wash) |
+| **`nature_clean`** | *Nature Comm.*, *NMI*, 4–5 series quantitative plots | `#2B5B84` / `#4E9A9A` / `#D96B43` / `#E0A458` / `#7F8C9A` / `#EDF3F8` |
+| **`morandi_soft`** | *Information Fusion*, *KBS*, *ESWA*, soft multi-band frameworks & 2–4 series charts | `#4A6B82` / `#6E9887` / `#C97A63` / `#D4A76A` / `#959CA6` / `#F2F4F7` |
+| **`finance_exec`** | *Financial Innovation*, *DSS*, *EJOR*, Econ / Finance / OR | `#1F4E79` / `#3D7A6E` / `#C85A32` / `#C79B3B` / `#8C96A0` / `#F0F3F6` |
+| **`ieee_crisp`** | *IEEE TKDE/TNNLS/TCSS*, *ACM TIST* dense technical comparisons | `#26547C` / `#2A9D8F` / `#E06D53` / `#E9B44C` / `#6C757D` / `#EEF3F7` |
+| **`okabe_soft`** | Dense 5–7 model curves requiring colorblind-safe separation | `#0072B2` / `#009E73` / `#D55E00` / `#E69F00` / `#CC79A7` / `#F3F6FA` |
