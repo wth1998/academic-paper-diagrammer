@@ -2,127 +2,88 @@
 
 # academic-paper-diagrammer
 
-***Nature*-Editorial Grade Academic Figure Engineering Skill for CS & Cross-Disciplinary AI+X Papers**
+**General-Purpose Academic Figure Engineering Skill for CS & Cross-Disciplinary AI+X SCI Papers**
 
-[![简体中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-8795A6?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/Language-English-1B5278?style=for-the-badge)](./README_EN.md)
+[![简体中文](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-64748B?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/Language-English-487199?style=for-the-badge)](./README_EN.md)
 
-*Provide a complete manuscript (Chinese or English), pick a structural direction in 5 seconds, and receive a zero-box, zero-clipart, 600 DPI lossless English PNG audited to `>= 9.0/10` by an embedded User-Proxy Chief Design Director.*
+*Target Venues: IEEE TPAMI / TKDE / TNNLS / TII / Information Fusion / KBS / ESWA / Pattern Recognition / ACM TOIS / NeurIPS / ICLR / ICML / KDD / WWW / SIGIR / ACL*
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> **Low Friction for Researchers, Zero Compromise on Craft**: The skill reads your full manuscript, consults a 24-sample Director-audited Gold Reference Library to propose **3 genuinely distinct visual directions** for a 5-second pick, then handles precision vector rendering, 600 DPI Python plotting, and ruthless pre-delivery review autonomously—delivering **one single 600 DPI lossless English `.png`**.
+## Core Capabilities
+
+Just attach your manuscript, method section, tables, or rough sketch—no diagramming jargon required:
+
+1. **Adaptive Triage (Vague & Explicit Prompts)**
+   * *Clear single-figure requests* -> execute directly following your constraints.
+   * *Open-ended or full-paper requests* (e.g., *"Here is my paper—recommend and draw suitable figures"*) -> reads the full paper first, proposes a concise **Paper Figure Plan**, and proceeds smoothly.
+2. **Automatic AI vs. Python Routing**
+   * **Principle diagrams, frameworks, model architectures, mechanism schematics, system workflows, sketch redraws** -> **Track A (Five-Stage Workflow)**: information subtraction -> organic hand-drawn draft -> surgical scientific polishing -> style-locked 2K editorial flat vector -> dual-scale audit.
+   * **Real-data quantitative charts** (bars, waterfalls, heatmaps, CI curves, ROC/PR, Pareto fronts, violin/box, UMAP/SHAP) -> **Track P (Deterministic 600 DPI Python Matplotlib)** using real manuscript tables only.
+3. **Paper-Wide Visual & Notation Consistency**
+   * Locks one **Paper Style Sheet** across every figure of a manuscript: unified `#FFFFFF` flat matte finish, Morandi middle-tier palette with fine darker-same-hue borders, 1-to-1 module-to-color mapping across both architectures and experimental plots, and exact math notation.
 
 ---
 
-## Core Capability Cards
+## Cross-Paradigm Showcase (Hand-Drawn Draft → 2K Editorial Flat Vector)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. Feedforward / Causal Routing Paradigm
 
-### 1. Interactive 3-Direction Ideation & 24-Sample Gold Library
-- **Inspiration before pixels**: Reads the full paper and consults the curated Gold Reference boards to propose **3 genuinely different visual metaphors** (never 3 shuffles of the same boxes) for rapid user selection.
-- **Zero-compromise foundation (Gate 0)**: Every single reference is full-resolution audited by `chief-design-director` (`>= 8.0/10`)—23 `PUBLISHED-GOLD` figures (*Nature*, *Nature Medicine*, *Nature Human Behaviour*, *NMI*, *Nature Comm.*, *NeurIPS*, *IEEE*) plus 1 explicitly tagged `HOUSE-GOLD` (`9.3/10`) precision vector exemplar.
+| Hand-Drawn Pre-Final Draft | Style-Locked 2K Editorial Flat Vector |
+| :---: | :---: |
+| <img src="docs/showcase/01_causal_routing_draft.png" alt="Causal Routing Hand-Drawn Draft" width="100%" /> | <img src="docs/showcase/01_causal_routing_final.png" alt="Causal Routing Final Flat Vector" width="100%" /> |
 
-</td>
-<td width="50%" valign="top">
+### 2. Dual-Phase Training / Inference & Signal Decomposition Paradigm
 
-### 2. Zero-Box *Nature*-Editorial Precision Vector System
-- **Structured ML/DL, Causal, Temporal, Graph & Math Architectures (Track V)**: Eliminates 4-sided card grids and cheap clipart (kitchen funnels, stick trees, thick-outlined icons) in favor of single-edge `3px` accent bars, ultra-light borderless tonal washes, `0.75pt` hairlines, `STIXGeneral` math + stacked fractions, authentic scatter/white-gap heatmap/ranked stem/multi-trajectory primitives, and zero-crossing Bezier ribbons at true 600 DPI.
-- **Quantitative Charts (Track P)**: Deterministic 600 DPI Python Matplotlib from real manuscript tables; Nano Banana 3 (Track A) reserved strictly for soft artistic/physical conceptual teasers anchored on `PUBLISHED-GOLD` references.
+| Hand-Drawn Composition Draft | Style-Locked 2K Editorial Flat Vector |
+| :---: | :---: |
+| <img src="docs/showcase/02_dual_phase_generative_draft.png" alt="Dual-Phase Generative Hand-Drawn Draft" width="100%" /> | <img src="docs/showcase/02_dual_phase_generative_final.png" alt="Dual-Phase Generative Final Flat Vector" width="100%" /> |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 3. Cyclic Iterative Agent / System Workflow Paradigm
 
-### 3. Embedded User-Proxy Chief Design Director (`chief-design-director`)
-- A read-only Art Director subagent audits every candidate at full native resolution against Gold References—catching text/arrow collisions, X-crossings, low contrast, causal leakage, and cheap graphics before the user ever sees a draft.
-- **Hard Delivery Gate**: Only **`READY_FOR_USER` (`>= 9.0 / 10`)** ships; paired with `paper-fidelity-reviewer` for equation- or table-dense figures.
+| Hand-Drawn Initial Draft (Diagnozing UI-Card & Crossing Flaws) | Style-Locked 2K Editorial Flat Vector (Zero Crossings + Exit) |
+| :---: | :---: |
+| <img src="docs/showcase/03_cyclic_agent_system_draft.png" alt="Cyclic Agent System Initial Draft" width="100%" /> | <img src="docs/showcase/03_cyclic_agent_system_final.png" alt="Cyclic Agent System Final Flat Vector" width="100%" /> |
 
-</td>
-<td width="50%" valign="top">
-
-### 4. Independent Editorial Judgment & Paper-Wide Consistency
-- **Constructive Pushback**: Flags peer-review red flags (overloaded single-column figures, 10-model tangled radars, fabricated metrics) and recommends Q1 alternatives.
-- **Sketch Redraw & Unified Visual Language**: Rebuilds rough PPT/hand sketches into editorial quality while enforcing identical module-to-color and notation mapping across every figure of a manuscript.
-
-</td>
-</tr>
-</table>
-
----
-
-## Visual Preview
-
-<details open>
-<summary><b>Expand / Collapse: Editorial Overview Gold Samples (ED-01 – ED-06, all ≥ 9.0/10) & 10 Verified 600 DPI Python Templates</b></summary>
+<details>
+<summary><b>Expand / Collapse: Curated 18-Sample CS+X Gold Reference Boards</b></summary>
 
 <p align="center">
-  <img src="docs/boards/board_01_editorial_overview.png" alt="Editorial Overview Gold Samples (ED-01 to ED-06)" width="96%" />
+  <img src="docs/boards/board_01_cs_x_architectures.png" alt="Curated CS+X Architecture & Model References" width="96%" />
 </p>
-
 <p align="center">
-  <img src="docs/boards/board_05_python_templates.png" alt="600 DPI Python Experimental Chart Templates" width="96%" />
+  <img src="docs/boards/board_02_experiments_and_workflow.png" alt="Curated Quantitative Plots & Workflow Exemplars" width="96%" />
 </p>
-
-> Browse all 5 contact boards in [docs/PLAYBOOK.md](docs/PLAYBOOK.md) or open [docs/gallery.html](docs/gallery.html) locally for offline interactive filtering and one-click HEX copy.
 
 </details>
 
 ---
 
-## Repository Layout
+## Quick Start
 
-```text
-academic-paper-diagrammer/
-├── SKILL.md                      # Main Agent Skill specification
-├── README.md                     # Chinese documentation (default)
-├── README_EN.md                  # English documentation
-├── references/
-│   ├── aesthetic_rules.md        # Zero-box Nature-editorial precision vector laws & 6 palettes
-│   ├── reviewer_prompts.md       # User-Proxy chief-design-director 3 gates & paper-fidelity-reviewer
-│   ├── task_to_chart_matrix.md   # 24-sample Gold Reference routing & task-to-chart matrix
-│   └── sample_catalog.json       # Metadata, provenance tier, Director scores, craft DNA & HEX swatches
-├── scripts/
-│   ├── fetch_reference.py        # Offline-first Gold Reference loader (uses resources/samples/)
-│   ├── render_svg_pub.py         # Deterministic SVG -> true 600 DPI lossless PNG renderer
-│   ├── pub_style.py              # 600 DPI single-PNG publication Matplotlib theme
-│   └── 01_*.py ... 10_*.py       # 10 verified 600 DPI experimental chart templates
-├── resources/
-│   └── samples/                  # 24 Director-audited offline high-res Gold Reference PNGs
-└── docs/
-    ├── PLAYBOOK.md               # Full handbook & curated reference boards
-    ├── gallery.html              # Offline interactive 24-sample Gold gallery
-    └── boards/                   # 5 high-resolution category contact boards
-```
+### 1. Install the Skill
 
----
-
-## Local Installation & Usage
-
-### 1. Clone into Your Local Skills Directory
-
-- **Antigravity Global**:
+* **Global (Recommended)**:
   ```bash
   git clone https://github.com/wth1998/academic-paper-diagrammer.git ~/.gemini/config/skills/academic-paper-diagrammer
   ```
-- **Single Paper Workspace**:
+* **Single Paper Workspace**:
   ```bash
   git clone https://github.com/wth1998/academic-paper-diagrammer.git <your-paper-dir>/.agents/skills/academic-paper-diagrammer
   ```
 
-### 2. Install Local Rendering Dependencies (One-Time)
+### 2. Optional Python Dependencies (for Track P 600 DPI Charts)
 
 ```bash
-pip install matplotlib seaborn numpy scipy pillow playwright
-playwright install chromium
+pip install matplotlib seaborn numpy scipy pillow
 ```
 
-### 3. Usage
+### 3. Everyday Prompts
 
-Attach any complete manuscript or data table and ask directly (e.g., *"Draw Fig. 1 overall framework for this paper"* or *"Plot 600 DPI comparison and ablation figures from Tables 2–3"*).
+* *"Here is my paper—find suitable figure types and draw them."*
+* *"Read this paper and draw Fig. 1 system architecture (or principle / framework diagram)."*
+* *"Generate all figures for this paper with consistent colors and math notation throughout."*
+* *"Redraw my attached PPT sketch into a clean SCI journal figure."*
